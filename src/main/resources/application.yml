@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: springjwtcors
+# [2] Value
+jwt:
+  # https://jwtsecrets.com/
+  secret: 
+  # 1??
+  expiration: 3600000
+
